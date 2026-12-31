@@ -17,6 +17,7 @@
     <nav aria-label="SourceHub">
       <a href="/sourcehub/">Overview</a>
       <a href="/sourcehub/privacy.html" aria-current="page">Privacy</a>
+      <a href="/sourcehub/terms.html">Terms</a>
     </nav>
   </header>
 
@@ -34,9 +35,10 @@
 
     <section>
       <h2>Visiting these pages</h2>
-      <p>GitHub Pages hosts the overview and this policy. GitHub receives technical request data and
+      <p>GitHub Pages hosts the overview, this policy and the <a href="/sourcehub/terms.html">Terms of Use</a>.
+        GitHub receives technical request data and
         <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">logs IP addresses for security</a>.
-        These two pages contain no tracking scripts and set no cookies of their own.
+        These three pages contain no tracking scripts and set no cookies of their own.
         Other Fovebo pages have a separate <a href="/privacy-policy.html">website privacy policy</a>.</p>
 
       <h2>Signing in</h2>
@@ -51,8 +53,8 @@
       <h2>Connected accounts</h2>
       <p>You decide which connections to set up. SourceHub contacts each provider to check access,
         list available sources and carry out requests from applications you authorize. The provider receives
-        the identifiers, search terms, filters or other details needed to answer a request. Clients cannot read your
-        drafts. They may still have access to a previously activated selection.</p>
+        the identifiers, search terms, filters or other details needed to answer a request. Clients cannot
+        read drafts. They may still have access to a previously activated selection.</p>
 
       <h3>Email via IMAP</h3>
       <p>SourceHub stores the mail server, login, encrypted password and folder settings. Searches and
@@ -64,15 +66,12 @@
         your two-step password. It keeps an encrypted session, account identifier and selected chat
         identifiers and labels. The setup phone number, QR challenge and two-step password are temporary.
         Requests can return messages, sender details, dates and files from selected groups and Saved Messages.</p>
-      <p>Messages may contain other people's data. Only share content you have permission to disclose.
-        Check <a href="https://telegram.org/tos/content-licensing">Telegram's rules on content and AI</a>
-        before connecting a client. Do not use Telegram data with AI unless the applicable terms and
-        permissions allow that use.</p>
     </section>
 
     <section id="google">
       <h2>Google Search Console</h2>
-      <p>Google authorization is optional. SourceHub requests only
+      <p>Where Google Search Console is enabled, connecting your Google account is optional.
+        SourceHub requests only
         <code>https://www.googleapis.com/auth/webmasters.readonly</code>. This permission lets it list
         Search Console properties and read performance reports without changing your sites or their settings.</p>
       <p>During setup, Google can return all properties available to your account and your permission
@@ -83,20 +82,20 @@
       <p>On request, SourceHub reads Google Web Search data for the requested dates. Reports can include
         website and page URLs, search queries, countries, device types, clicks, impressions, click-through
         rate and average position. SourceHub does not schedule reports or store raw reports.</p>
-      <p>Google's offline authorization lets SourceHub renew access while you are signed out.
-        SourceHub saves an encrypted refresh token with your private draft, stores your website
-        selections and keeps short-lived access tokens in memory.
-        It does not give these tokens to connected applications.</p>
+      <p>After successful authorization, SourceHub saves an encrypted refresh token with your
+        private draft. This lets it renew access when needed, even while you are signed out.
+        It stores the websites you select and keeps short-lived access tokens in memory.
+        It does not give either type of token to connected applications.</p>
 
       <h3>Limited Use</h3>
       <p>Fovebo LLC will use and transfer information received from Google APIs only as permitted by the
         <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
         including its Limited Use requirements. This covers Google data and information derived from it.
-        We use it to provide
-        the Search Console features you request and share results with applications you authorize
-        for that purpose. We do not sell Google data, use it for advertising or train AI models on it.</p>
-      <p>We limit human access to Google data to situations the policy permits, such as your explicit
-        consent to review specific data, a security investigation or a legal requirement.</p>
+        We use this data for the Search Console features you request and share it with your
+        authorized applications only with your consent for that purpose. We do not sell Google data,
+        use it for advertising or train AI models on it.</p>
+      <p>The same rules limit when people may read Google data. Examples include your explicit
+        permission to review specific data, a necessary security investigation or a legal obligation.</p>
     </section>
 
     <section id="clients">
@@ -119,16 +118,20 @@
 
     <section id="retention">
       <h2>What we keep and why</h2>
-      <p>SourceHub retrieves messages and attachments as needed. It keeps account bindings, connection
-        names, drafts, settings, selections and encrypted credentials so you can manage and use your
-        connections across sessions. Technical logs can include sign-in outcomes, timestamps and errors.
-        We use them to diagnose failures and investigate security events.</p>
-      <p>We retain records of configuration changes, permissions and withdrawals to verify access and
-        prevent old permissions from returning after recovery. Historical selections and encrypted
-        credentials can remain after removal. Encrypted backups can contain earlier versions. We keep
-        recovery records and critical withdrawal history for as long as the affected state can be restored.
-        Removal does not automatically purge these records. We can delete obsolete encrypted
-        credentials from active storage only after all readers have stopped using them.</p>
+      <p>SourceHub retrieves messages and attachments as needed. It stores account identifiers,
+        connection names, drafts, settings, selections and encrypted credentials so you can use your
+        connections across sessions. We use technical logs, including timestamps, sign-in outcomes and
+        errors, to diagnose failures and investigate security events.</p>
+      <p>Pausing a connection keeps its settings and credentials so you can review and reactivate it.
+        Discarding a draft, replacing a credential or removing a connection can leave historical settings
+        and encrypted credentials, including earlier Google refresh tokens, in storage. Revoking access
+        at Google does not erase those copies.</p>
+      <p>We keep records of changes, permissions and withdrawals to verify access. Encrypted backups
+        can contain earlier settings and credentials. Restoring a backup can bring back those copies.
+        We retain the withdrawal history needed to prevent old permissions from returning for as long
+        as the affected backups can be restored. <strong>Blocking access does not delete the data.</strong>
+        SourceHub currently has no way to permanently erase all copies of an obsolete Google refresh
+        token from both active storage and recoverable backups.</p>
     </section>
 
     <section id="deletion">
@@ -138,10 +141,10 @@
           to stop access and keep its settings. <strong>Permanently remove</strong> retires the connection
           and reserves its name permanently. These actions do not delete content at the
           provider or revoke your Google authorization.</li>
-        <li>To revoke Google access, open your
-          <a href="https://myaccount.google.com/connections">Google Account connections</a>, select SourceHub
-          and remove access. This separate step may affect other connections using the same Google account
-          and project.</li>
+        <li>Before revoking Google access, check which connections you still need. Revocation can
+          disconnect all clients using that Google account in the same Google project. To proceed, open
+          <a href="https://myaccount.google.com/connections">Google Account connections</a>,
+          find the SourceHub authorization and remove access.</li>
         <li>To end a Telegram session, use <strong>Settings → Devices</strong> in Telegram.
           Removing a Telegram connection in SourceHub leaves the device signed in and permanently
           reserves that Telegram account in SourceHub.</li>
@@ -150,8 +153,8 @@
       </ul>
       <p>To request access, correction or deletion, email
         <a href="mailto:legal@fovebo.com">legal@fovebo.com</a>. Describe your request without sending passwords,
-        tokens or message contents. We may need to verify your identity. We use your contact details
-        and correspondence to handle the request and explain any records we need to retain.</p>
+        tokens or message contents. We may need to verify your identity. We use your contact details and
+        correspondence to assess the request, respond and explain any limits on deletion.</p>
       <address>Fovebo LLC, 7901 4th St N Ste 300, St. Petersburg, FL 33702, USA</address>
     </section>
   </main>
@@ -159,6 +162,7 @@
   <footer>
     <span>Fovebo LLC</span>
     <a href="/sourcehub/">SourceHub overview</a>
+    <a href="/sourcehub/terms.html">Terms of Use</a>
     <a href="/legal-notice.html">Legal Notice</a>
   </footer>
 </body>
