@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>SourceHub Privacy Policy · Fovebo LLC</title>
+  <meta name="description"
+        content="What SourceHub reads and stores, what authorized applications can receive and how to stop access or request deletion.">
+  <link rel="canonical" href="https://fovebo.com/sourcehub/privacy.html">
+  <link rel="icon" href="/assets/img/favicon-32x32.png">
+  <link rel="stylesheet" href="/sourcehub/site.css">
+</head>
+<body>
+  <header>
+    <a href="/en/"><img src="/assets/img/logo.webp" width="802" height="194" alt="Fovebo"></a>
+    <nav aria-label="SourceHub">
+      <a href="/sourcehub/">Overview</a>
+      <a href="/sourcehub/privacy.html" aria-current="page">Privacy</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>SourceHub Privacy Policy</h1>
+    <p class="lead">Fovebo LLC, Florida, USA, operates <a href="/sourcehub/">SourceHub</a>.
+      This policy covers the public SourceHub pages and the service you use after signing in.</p>
+    <nav class="contents" aria-label="On this page">
+      <a href="#connections">Connected accounts</a>
+      <a href="#google">Google data</a>
+      <a href="#clients">Sharing</a>
+      <a href="#retention">Retention</a>
+      <a href="#deletion">Access and deletion</a>
+    </nav>
+
+    <section>
+      <h2>Visiting these pages</h2>
+      <p>GitHub Pages hosts the overview and this policy. GitHub receives technical request data and
+        <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">logs IP addresses for security</a>.
+        These two pages contain no tracking scripts and set no cookies of their own.
+        Other Fovebo pages have a separate <a href="/privacy-policy.html">website privacy policy</a>.</p>
+
+      <h2>Signing in</h2>
+      <p>SourceHub uses your account identifier, sign-in session and permissions to check your identity,
+        keep accounts separate and control access. The sign-in service and SourceHub use necessary cookies
+        to complete sign-in, handle a provider's response and protect against forged requests.
+        A SourceHub web session lasts at most one hour and ends after 15 minutes of inactivity or sooner
+        if your sign-in expires. Connecting an account requires a separate step.</p>
+    </section>
+
+    <section id="connections">
+      <h2>Connected accounts</h2>
+      <p>You decide which connections to set up. SourceHub contacts each provider to check access,
+        list available sources and carry out requests from applications you authorize. The provider receives
+        the identifiers, search terms, filters or other details needed to answer a request. Clients cannot read your
+        drafts. They may still have access to a previously activated selection.</p>
+
+      <h3>Email via IMAP</h3>
+      <p>SourceHub stores the mail server, login, encrypted password and folder settings. Searches and
+        retrievals can return sender and recipient details, subjects, dates, message text and attachments.
+        If you include subfolders, new folders under a selected folder may also become accessible.</p>
+
+      <h3>Telegram</h3>
+      <p>During setup SourceHub processes your phone number, a QR sign-in challenge and, if requested,
+        your two-step password. It keeps an encrypted session, account identifier and selected chat
+        identifiers and labels. The setup phone number, QR challenge and two-step password are temporary.
+        Requests can return messages, sender details, dates and files from selected groups and Saved Messages.</p>
+      <p>Messages may contain other people's data. Only share content you have permission to disclose.
+        Check <a href="https://telegram.org/tos/content-licensing">Telegram's rules on content and AI</a>
+        before connecting a client. Do not use Telegram data with AI unless the applicable terms and
+        permissions allow that use.</p>
+    </section>
+
+    <section id="google">
+      <h2>Google Search Console</h2>
+      <p>Google authorization is optional. SourceHub requests only
+        <code>https://www.googleapis.com/auth/webmasters.readonly</code>. This permission lets it list
+        Search Console properties and read performance reports without changing your sites or their settings.</p>
+      <p>During setup, Google can return all properties available to your account and your permission
+        level for each. SourceHub shows supported domain and URL-prefix properties. When you save your
+        choices and again when you activate them, it requests a small report to check access to each site.
+        <strong>Only websites you explicitly select and activate become available to your authorized
+        applications.</strong></p>
+      <p>On request, SourceHub reads Google Web Search data for the requested dates. Reports can include
+        website and page URLs, search queries, countries, device types, clicks, impressions, click-through
+        rate and average position. SourceHub does not schedule reports or store raw reports.</p>
+      <p>Google's offline authorization lets SourceHub renew access while you are signed out.
+        SourceHub saves an encrypted refresh token with your private draft, stores your website
+        selections and keeps short-lived access tokens in memory.
+        It does not give these tokens to connected applications.</p>
+
+      <h3>Limited Use</h3>
+      <p>Fovebo LLC will use and transfer information received from Google APIs only as permitted by the
+        <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+        including its Limited Use requirements. This covers Google data and information derived from it.
+        We use it to provide
+        the Search Console features you request and share results with applications you authorize
+        for that purpose. We do not sell Google data, use it for advertising or train AI models on it.</p>
+      <p>We limit human access to Google data to situations the policy permits, such as your explicit
+        consent to review specific data, a security investigation or a legal requirement.</p>
+    </section>
+
+    <section id="clients">
+      <h2>What authorized applications receive</h2>
+      <p>Every application you authorize through the Model Context Protocol (MCP) can see the names
+        and identifiers of your active sources and request data from them. For example, when ChatGPT
+        requests a Search Console report on your behalf, SourceHub sends the results to ChatGPT.
+        An email request may return messages or attachments. SourceHub does not send your provider
+        passwords or Telegram session to MCP clients.</p>
+      <p>Client providers may retain results in chats, files or other records. Their policies and your
+        account or workspace settings affect retention, human review and model training. SourceHub
+        cannot change those settings or erase copies held by a client.</p>
+      <p>Before activation, check every authorized client. For example, OpenAI may use data from
+        connected apps to train models if <strong>Improve the model for everyone</strong> is on in a
+        personal ChatGPT account. Review your
+        <a href="https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt">ChatGPT data controls</a>
+        and workspace rules. Do not share Google data with a client that would use it for unrelated
+        purposes, including general model training.</p>
+    </section>
+
+    <section id="retention">
+      <h2>What we keep and why</h2>
+      <p>SourceHub retrieves messages and attachments as needed. It keeps account bindings, connection
+        names, drafts, settings, selections and encrypted credentials so you can manage and use your
+        connections across sessions. Technical logs can include sign-in outcomes, timestamps and errors.
+        We use them to diagnose failures and investigate security events.</p>
+      <p>We retain records of configuration changes, permissions and withdrawals to verify access and
+        prevent old permissions from returning after recovery. Historical selections and encrypted
+        credentials can remain after removal. Encrypted backups can contain earlier versions. We keep
+        recovery records and critical withdrawal history for as long as the affected state can be restored.
+        Removal does not automatically purge these records. We can delete obsolete encrypted
+        credentials from active storage only after all readers have stopped using them.</p>
+    </section>
+
+    <section id="deletion">
+      <h2>Stop access or request deletion</h2>
+      <ul>
+        <li>In <strong>Connections</strong>, open a connection and choose <strong>Pause connection</strong>
+          to stop access and keep its settings. <strong>Permanently remove</strong> retires the connection
+          and reserves its name permanently. These actions do not delete content at the
+          provider or revoke your Google authorization.</li>
+        <li>To revoke Google access, open your
+          <a href="https://myaccount.google.com/connections">Google Account connections</a>, select SourceHub
+          and remove access. This separate step may affect other connections using the same Google account
+          and project.</li>
+        <li>To end a Telegram session, use <strong>Settings → Devices</strong> in Telegram.
+          Removing a Telegram connection in SourceHub leaves the device signed in and permanently
+          reserves that Telegram account in SourceHub.</li>
+        <li>Disconnect applications you no longer use. To delete results already received by a client,
+          use its deletion controls or contact its provider.</li>
+      </ul>
+      <p>To request access, correction or deletion, email
+        <a href="mailto:legal@fovebo.com">legal@fovebo.com</a>. Describe your request without sending passwords,
+        tokens or message contents. We may need to verify your identity. We use your contact details
+        and correspondence to handle the request and explain any records we need to retain.</p>
+      <address>Fovebo LLC, 7901 4th St N Ste 300, St. Petersburg, FL 33702, USA</address>
+    </section>
+  </main>
+
+  <footer>
+    <span>Fovebo LLC</span>
+    <a href="/sourcehub/">SourceHub overview</a>
+    <a href="/legal-notice.html">Legal Notice</a>
+  </footer>
+</body>
+</html>
