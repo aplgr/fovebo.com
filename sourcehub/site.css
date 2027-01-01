@@ -1,0 +1,178 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0 auto;
+  padding: 1.25rem clamp(1rem, 4vw, 2.5rem) 2rem;
+  max-width: 980px;
+  background: #f7fafc;
+  color: #182b3d;
+  font: 1.0625rem/1.65 system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+a {
+  color: #245b88;
+  text-underline-offset: .2em;
+}
+
+a:hover {
+  color: #182b3d;
+}
+
+a:focus-visible {
+  outline: 3px solid #9e4900;
+  outline-offset: 4px;
+  border-radius: .2rem;
+}
+
+header, nav, .actions, footer {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .75rem 1.5rem;
+}
+
+header, main {
+  background: #fff;
+  border: 1px solid #dde6ee;
+  box-shadow: 0 2px 15px rgb(24 43 61 / 5%);
+}
+
+header {
+  justify-content: space-between;
+  padding: 1rem clamp(1rem, 4vw, 2rem);
+  border-radius: 1rem;
+}
+
+header img {
+  display: block;
+  width: clamp(6rem, 20vw, 9rem);
+  height: auto;
+}
+
+nav, footer {
+  font-size: .9375rem;
+}
+
+header nav a {
+  display: inline-block;
+  padding-block: .3rem;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+header [aria-current] {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: .45em;
+}
+
+main {
+  margin: 1.5rem 0;
+  padding: clamp(1.25rem, 6vw, 3.75rem);
+  border-radius: .5rem;
+  overflow-wrap: anywhere;
+}
+
+h1, h2, h3 {
+  color: #1f4f82;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 3rem);
+  letter-spacing: -.035em;
+}
+
+h2 {
+  margin: 2rem 0 .75rem;
+  font-size: 1.45rem;
+}
+
+h3 {
+  margin: 1.4rem 0 .35rem;
+  font-size: 1.15rem;
+}
+
+p {
+  margin: 0 0 .9rem;
+}
+
+.lead {
+  margin: .9rem 0;
+  font-size: 1.2rem;
+}
+
+.actions {
+  margin: 1.6rem 0 2.25rem;
+  font-weight: 600;
+}
+
+.button {
+  padding: .75rem 1.5rem;
+  border-radius: .75rem;
+  color: #fff;
+  background: #336791;
+  text-decoration: none;
+}
+
+.button:hover {
+  background: #1f4f82;
+  color: #fff;
+}
+
+.contents {
+  padding: 1rem 1.25rem;
+  gap: .5rem 1.25rem;
+  background: #f1f6fb;
+  border-radius: .5rem;
+}
+
+section {
+  scroll-margin-top: 1.25rem;
+}
+
+section + section {
+  border-top: 1px solid #dde6ee;
+  margin-top: 2rem;
+}
+
+ul {
+  padding-left: 1.3rem;
+}
+
+li + li {
+  margin-top: .75rem;
+}
+
+address, footer {
+  color: #485f73;
+  font-style: normal;
+}
+
+footer {
+  justify-content: center;
+}
+
+@media (max-width: 32rem) {
+  header, header nav, footer {
+    gap: .5rem 1rem;
+  }
+
+  header, header nav {
+    justify-content: center;
+  }
+
+  header {
+    flex-direction: column;
+    padding-block: .9rem .7rem;
+  }
+
+  .actions, footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
